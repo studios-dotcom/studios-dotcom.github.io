@@ -1,2 +1,0 @@
-# Deepglow (com.deepglow.game) - authorized ad sellers.
-# Replace this file's contents with the lines from LevelPlay (app-ads.txt) before publishing the site.
