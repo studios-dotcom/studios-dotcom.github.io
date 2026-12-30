@@ -1,5 +1,6 @@
 # app-ads.txt for Deepglow (com.deepglow.game) by Arc Studioz
 OWNERDOMAIN=studios-dotcom.github.io
+google.com, pub-5128591501116914, DIRECT, f08c47fec0942fa0
 
 # LevelPlay / ironSource (publisher 707115)
 ironsrc.com, 707115, DIRECT
